@@ -3,7 +3,7 @@
 
 # 👋 Hi, I'm Giri G
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Java+Backend+Developer;Spring+Boot+Learner;Open+Source+Enthusiast;Building+Free+Degree+Library" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=L2+Data+Associate+%40+Amazon;AWS+Cloud+Practitioner;Data+Analyst;Junior+Data+Engineer" />
 
 </div>
 
