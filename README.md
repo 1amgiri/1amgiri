@@ -19,6 +19,16 @@
 
 ---
 
+# 🏆 Certifications
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" alt="AWS Certified Cloud Practitioner"/>
+
+</p>
+
+---
+
 # 📊 GitHub Analytics
 
 <p align="center">
